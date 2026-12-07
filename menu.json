@@ -1,17 +1,17 @@
 {
-  "version": "2026-11-30",
-  "week": "Mo 30.11. – Fr 04.12.2026",
+  "version": "2026-12-07",
+  "week": "Mo 07.12. – Fr 11.12.2026",
   "dishes": [
     {
-      "id": "curry",
-      "name": "Panang Curry",
-      "short": "Curry",
+      "id": "rotcurry",
+      "name": "Rotes Curry",
+      "short": "Rotes Curry",
       "join": ""
     },
     {
-      "id": "padseeew",
-      "name": "Gebratene Reisnudeln (Pad See Ew)",
-      "short": "Pad See Ew",
+      "id": "nudeln",
+      "name": "Gebratene Reisnudeln (Pad Sen)",
+      "short": "Gebr. Nudeln",
       "join": "m/"
     }
   ],
