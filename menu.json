@@ -1,17 +1,17 @@
 {
-  "version": "2026-12-07",
-  "week": "Mo 07.12. – Fr 11.12.2026",
+  "version": "2026-12-14",
+  "week": "Mo 14.12. – Fr 18.12.2026",
   "dishes": [
     {
-      "id": "rotcurry",
-      "name": "Rotes Curry",
-      "short": "Rotes Curry",
+      "id": "massaman",
+      "name": "Massaman Curry",
+      "short": "Massaman",
       "join": ""
     },
     {
-      "id": "nudeln",
-      "name": "Gebratene Reisnudeln (Pad Sen)",
-      "short": "Gebr. Nudeln",
+      "id": "padthai",
+      "name": "Gebratene Reisnudeln (Pad Thai)",
+      "short": "Pad Thai",
       "join": "m/"
     }
   ],
