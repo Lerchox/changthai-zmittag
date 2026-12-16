@@ -180,7 +180,7 @@ const r05 = n => Math.round(n * 20) / 20;
 const dish = id => S.menu.dishes.find(d => d.id === id) || { short: "?", join: "" };
 const prot = id => S.menu.proteins.find(p => p.id === id) || { msg: "?", small: 0, large: 0 };
 const unit = o => { const p = prot(o.protein); return Number(o.size === "gross" ? p.large : p.small) || 0; };
-const label = o => { const d = dish(o.dish); return [d.short, d.join, prot(o.protein).msg, o.size, o.spice].filter(Boolean).join(" "); };
+const label = o => { const d = dish(o.dish); return [d.short, d.join, prot(o.protein).msg, o.size, o.spice, d.peanuts && o.nuts === "ohne" ? "ohne Erdnüsse" : ""].filter(Boolean).join(" "); };
 
 function aggregated() {
   const map = new Map();
@@ -403,7 +403,8 @@ function render() {
 let draft = null;
 function openSheet(personId) {
   const last = [...S.orders].reverse().find(o => o.personId === personId);
-  draft = last ? { ...last, id: null, qty: 1 } : { personId, dish: S.menu.dishes[0]?.id, protein: S.menu.proteins[0]?.id, size: "klein", spice: S.menu.spices[0], qty: 1 };
+  draft = last ? { ...last, id: null, qty: 1 } : { personId, dish: S.menu.dishes[0]?.id, protein: S.menu.proteins[0]?.id, size: "klein", spice: S.menu.spices[0], nuts: "mit", qty: 1 };
+  if (!draft.nuts) draft.nuts = "mit";
   draft.personId = personId; renderSheet();
 }
 function renderSheet() {
@@ -416,6 +417,7 @@ function renderSheet() {
     <div class="field"><span class="label">Mit</span>${seg("protein", S.menu.proteins.map(x => [x.id, x.name, `${x.small}.– / ${x.large}.–`]))}</div>
     <div class="field"><span class="label">Grösse</span>${seg("size", [["klein", "klein"], ["gross", "gross"]])}</div>
     <div class="field"><span class="label">Schärfe</span>${seg("spice", S.menu.spices.map(s => [s, s]), "spice")}</div>
+    ${dish(draft.dish).peanuts ? `<div class="field"><span class="label">Erdnüsse</span>${seg("nuts", [["mit", "mit Erdnüssen"], ["ohne", "ohne Erdnüsse"]])}</div>` : ""}
     <div class="person-head"><div class="stepper"><button type="button" id="minus" aria-label="weniger">−</button><span class="num">${draft.qty}</span><button type="button" id="plus" aria-label="mehr">+</button></div>
       <span class="num muted">${chf(unit(draft) * draft.qty)}</span></div>
     <div class="msg small">${draft.qty}x ${esc(label(draft))}</div>

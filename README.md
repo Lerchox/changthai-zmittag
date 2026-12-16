@@ -23,3 +23,5 @@ Inoffizielles Hilfsmittel, nicht von ChangThai.
 ## Wochenmenü aktualisieren
 
 Das Menü steht in `menu.json`. Neue Woche: Gerichte und Preise anpassen und `version` ändern (z.B. Datum des Montags). Beim nächsten Öffnen übernimmt jede App das neue Menü automatisch.
+
+Gerichte mit Erdnüssen (z.B. Massaman Curry) bekommen in `menu.json` den Eintrag `"peanuts": true`. Dann erscheint beim Bestellen die Wahl «mit / ohne Erdnüsse» (Standard: mit). In der Nachricht steht nur die Abweichung, also «ohne Erdnüsse».
