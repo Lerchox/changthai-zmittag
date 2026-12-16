@@ -1,12 +1,13 @@
 {
-  "version": "2026-12-14",
+  "version": "2026-12-14b",
   "week": "Mo 14.12. – Fr 18.12.2026",
   "dishes": [
     {
       "id": "massaman",
       "name": "Massaman Curry",
       "short": "Massaman",
-      "join": ""
+      "join": "",
+      "peanuts": true
     },
     {
       "id": "padthai",
