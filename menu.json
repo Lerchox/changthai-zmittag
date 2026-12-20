@@ -1,19 +1,24 @@
 {
-  "version": "2026-12-14b",
-  "week": "Mo 14.12. – Fr 18.12.2026",
+  "version": "2026-12-21",
+  "week": "Mo 21.12. – Mi 23.12.2026",
   "dishes": [
     {
-      "id": "massaman",
-      "name": "Massaman Curry",
-      "short": "Massaman",
-      "join": "",
-      "peanuts": true
+      "id": "gruencurry",
+      "name": "Grünes Curry",
+      "short": "Grünes Curry",
+      "join": ""
     },
     {
-      "id": "padthai",
-      "name": "Gebratene Reisnudeln (Pad Thai)",
-      "short": "Pad Thai",
+      "id": "nudeln",
+      "name": "Gebratene Reisnudeln (Pad Sen)",
+      "short": "Gebr. Nudeln",
       "join": "m/"
+    },
+    {
+      "id": "padgrapau",
+      "name": "Pad Grapau (nur mit Rinderhackfleisch, solange Vorrat)",
+      "short": "Pad Grapau",
+      "join": ""
     }
   ],
   "proteins": [
