@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21",
+  "version": "2026-12-21b",
   "week": "Mo 21.12. – Mi 23.12.2026",
   "dishes": [
     {
@@ -12,13 +12,16 @@
       "id": "nudeln",
       "name": "Gebratene Reisnudeln (Pad Sen)",
       "short": "Gebr. Nudeln",
-      "join": "m/"
+      "join": "m/",
+      "peanuts": true
     },
     {
       "id": "padgrapau",
       "name": "Pad Grapau (nur mit Rinderhackfleisch, solange Vorrat)",
       "short": "Pad Grapau",
-      "join": ""
+      "join": "",
+      "small": 16,
+      "large": 18
     }
   ],
   "proteins": [

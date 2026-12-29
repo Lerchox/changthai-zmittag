@@ -24,4 +24,6 @@ Inoffizielles Hilfsmittel, nicht von ChangThai.
 
 Das Menü steht in `menu.json`. Neue Woche: Gerichte und Preise anpassen und `version` ändern (z.B. Datum des Montags). Beim nächsten Öffnen übernimmt jede App das neue Menü automatisch.
 
-Gerichte mit Erdnüssen (z.B. Massaman Curry) bekommen in `menu.json` den Eintrag `"peanuts": true`. Dann erscheint beim Bestellen die Wahl «mit / ohne Erdnüsse» (Standard: mit). In der Nachricht steht nur die Abweichung, also «ohne Erdnüsse».
+**Erdnüsse:** Die Wahl «mit / ohne Erdnüsse» gibt es bei jedem Gericht, und die Nachricht nennt sie immer. `"peanuts": true` in `menu.json` legt nur fest, dass «mit» vorgewählt ist. Das gilt für Gerichte, die normalerweise Erdnüsse enthalten: gebratene Reisnudeln und Massaman Curry.
+
+**Fester Preis:** Neben Menü 1 (Curry) und Menü 2 (gebratene Reisnudeln) hat jedes weitere Menü einen festen Preis für klein und gross, z.B. Pad Grapau mit `"small": 16, "large": 18` direkt beim Gericht. Dann entfällt die Wahl von Fleisch oder Vegi.
